@@ -13,7 +13,7 @@ Hindi, Tamil, Kannada and Telugu using IndicBERT.
 - Handling of code-mixed and Romanized text
 - Context-aware detection
 - Confidence and uncertainty estimation
-- 
+  
 ## Proposed System Flow
 
 Input
